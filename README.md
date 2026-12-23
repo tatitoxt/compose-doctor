@@ -5,6 +5,8 @@
 
 Offline CLI that diagnoses Docker Compose projects before you start the stack.
 
+**Agent skill available on Agensi**, with a tested local helper and examples. Get the [individual skill](https://www.agensi.io/skills/compose-doctor-docker-compose-preflight) or all four in the [Developer Workflow Pack ($29)](https://www.agensi.io/bundles/developer-workflow-pack-4-skills).
+
 <p align="center">
   <img src="docs/demo.svg" width="880" alt="compose-doctor diagnosing a project in 2 ms">
 </p>
